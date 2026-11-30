@@ -37,7 +37,27 @@
         console.dir(tag_element);
  
 
-// search element in console of browser by div.innerText
+// search element in console of browser by div.innerText and div.innerHTML for tags /html code 
  let div =document.querySelector("div");
  console.dir(div);
         
+ // aslo do div.innerText ="  abcd";  ==changes html code in runtime on browser in console
+ 
+ //textContent = returns hidden text on console
+
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ // attribute
+//to get attribute we use getAttribute 
+let para = document.querySelector("p");         //we get paragraph class name by this tag 
+console.log(para.getAttribute("class"));        //for all paragraph and other tag except <div> tag
+
+// for div tag
+
+let div_idname=div.getAttribute("id");          // here we get id of div tag by this type .
+console.log(div_idname);                        // same for name attribute.
+
+// to set attribute from existing to new value we use
+
+//let para = document.querySelector("p");   
+console.log(para.setAttribute("abc","Intro")); 
+//   here in console it will show undefined but in element it is been done
