@@ -1,6 +1,13 @@
 body {
     background-color: pink;
 }
+#fr{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    color: white;
+    border: 2px solid black;
+}
 
 #heading{
     color: blue;
