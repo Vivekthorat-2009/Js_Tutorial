@@ -153,4 +153,20 @@
 ![alt text](image-17.png)
 
 ![alt text](image-18.png)
+<br>
+<h1>property of dom </h1>
+![alt text](image-19.png)
 
+<h1>dom manipulation</h1>
+![alt text](image-20.png)
+<h1>here is link of mdn resource for js events
+</h1>
+
+
+we can also handle events inside html code but it becomes very much complecated so we use javascript to handle event 
+and html handling know as inline event handling
+
+
+with this priority of inline code is less thanm js code 
+
+js code event will run first as compared to inline code 
