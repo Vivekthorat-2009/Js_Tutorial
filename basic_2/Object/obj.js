@@ -1,5 +1,5 @@
-//object using {} , key value pair
-   let obj = {
+//object using {} , key value pair 
+   let obj = {              //creating object directly without class
     name: "Vivek",
     age: 17,
     
@@ -62,3 +62,13 @@ let obj18 = { name: "VIRAT KOHLI" };
 console.log(typeof obj18 === "object" && obj18 !== null);
 //------------------------------------------------------------------
 //----------------------------------------------------------------------
+// adding method
+const student={
+    full_name:"vivek thorat",
+    marks:99,
+    printmarks:function()
+    {          //behaviour or method or function
+        console.log(this.marks)     //this is pointer or reference of current object 
+
+    }
+}// prototype is nothing but the object
