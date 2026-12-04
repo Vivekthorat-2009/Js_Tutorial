@@ -121,6 +121,9 @@
 <br>
 #object  between and new object 
 ![alt text](image-8.png)
+<br>
+<h1>prototype in java script</h1>
+![alt text](image-21.png)
 
 <br>
 -Difference between Map and Object
