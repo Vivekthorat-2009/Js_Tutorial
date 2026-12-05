@@ -124,6 +124,7 @@
 <br>
 <h1>prototype in java script</h1>
 ![alt text](image-21.png)
+<h1><b>if object&protoype have same method objects method  is been used</b><h1>
 
 <br>
 -Difference between Map and Object
