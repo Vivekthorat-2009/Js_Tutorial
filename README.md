@@ -174,3 +174,13 @@ and html handling know as inline event handling
 with this priority of inline code is less thanm js code 
 
 js code event will run first as compared to inline code 
+
+\------------------------------------------------------------\
+<br>
+<br>
+java advanced
+asyn await>>promise chains>>callback hell
+
+1.synchronous= code run in the as code is written form 1 line to n number of line 
+
+2.Asynchronous= code run according to instruction given by programmer .
