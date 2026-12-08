@@ -37,6 +37,32 @@ function calculator(a,b,sumCallback){
 calculator(1,2,sum);    //we dont use sum() no parenthesis
 
 
-// now problem arise in callback is follows
+// now problem arise in nested callback is follows
 ///callback hell-condition were there are nested callback
 //nesting = multiple if else or loop in loop etc
+
+function getdata(dataId){
+  setTimeout(()=>{
+      console.log("data",dataId);
+  },2000);
+
+}
+
+getdata(1);
+getdata(2);
+getdata(3);
+//prints All 123 after 2 sec
+//if we want to wait for 2 sec and then print 1,wait 2sec then 2 ..
+function getdata1(dataId1,getNextData1){
+  setTimeout(()=>{
+      console.log("data",dataId1);
+      if(getNextData1){
+        getNextData1();
+      }
+      
+  },2000);
+
+}
+getdata1(1,()=>{
+    getdata(2)
+});
