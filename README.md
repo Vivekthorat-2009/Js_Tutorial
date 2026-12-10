@@ -184,3 +184,24 @@ asyn await>>promise chains>>callback hell
 1.synchronous= code run in the as code is written form 1 line to n number of line 
 
 2.Asynchronous= code run according to instruction given by programmer .
+
+3.callback
+
+3.callback hell=nested cll back 
+
+//to solve callback hell there is 
+
+
+4.promises
+![alt text](image-22.png)
+ a code eventually completion of task
+promises is object in javascript
+state of promise
+-pending
+-fulfilled(resolved)
+-rejected// //it is used when we send request to API and it send us response in form of promise
+
+
+
+await means waiting / pause all asyn function till promise is settle
+used with only asyn func
